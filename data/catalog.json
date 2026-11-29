@@ -1,7 +1,7 @@
 {
   "version": 1,
   "description": "SIENA Sentinel-1 RGB flood classification GeoTIFF granules",
-  "product_count": 2304,
+  "product_count": 2314,
   "available_dates": [
     "20251214",
     "20251217",
@@ -39205,6 +39205,176 @@
       "center": [
         -65.51956891787795,
         17.996415573369994
+      ]
+    },
+    {
+      "id": "SIENA_2classes_RGB_S1D_IW_GRDH_1SDV_20261128T132358_20261128T132427_005668_00AE1B_0B32_sigma0_vv_30m",
+      "filename": "SIENA_2classes_RGB_S1D_IW_GRDH_1SDV_20261128T132358_20261128T132427_005668_00AE1B_0B32_sigma0_vv_30m.tif",
+      "sensing_start": "2026-11-28T13:23:58Z",
+      "sensing_end": "2026-11-28T13:24:27Z",
+      "sensing_date": "20261128",
+      "bounds": [
+        -110.84639018419452,
+        44.13957389218352,
+        -107.15050552660146,
+        46.41763969500342
+      ],
+      "center": [
+        -108.99844785539798,
+        45.27860679359347
+      ]
+    },
+    {
+      "id": "SIENA_2classes_RGB_S1D_IW_GRDH_1SDV_20261128T132427_20261128T132452_005668_00AE1B_6EE4_sigma0_vv_30m",
+      "filename": "SIENA_2classes_RGB_S1D_IW_GRDH_1SDV_20261128T132427_20261128T132452_005668_00AE1B_6EE4_sigma0_vv_30m.tif",
+      "sensing_start": "2026-11-28T13:24:27Z",
+      "sensing_end": "2026-11-28T13:24:52Z",
+      "sensing_date": "20261128",
+      "bounds": [
+        -111.18363183237858,
+        42.656320199273736,
+        -107.65069232721221,
+        44.647119396131515
+      ],
+      "center": [
+        -109.41716207979539,
+        43.651719797702626
+      ]
+    },
+    {
+      "id": "SIENA_2classes_RGB_S1D_IW_GRDH_1SDV_20261128T132452_20261128T132517_005668_00AE1B_9101_sigma0_vv_30m",
+      "filename": "SIENA_2classes_RGB_S1D_IW_GRDH_1SDV_20261128T132452_20261128T132517_005668_00AE1B_9101_sigma0_vv_30m.tif",
+      "sensing_start": "2026-11-28T13:24:52Z",
+      "sensing_end": "2026-11-28T13:25:17Z",
+      "sensing_date": "20261128",
+      "bounds": [
+        -111.51594783874258,
+        41.16754226495803,
+        -108.07101466405629,
+        43.13689655100658
+      ],
+      "center": [
+        -109.79348125139944,
+        42.1522194079823
+      ]
+    },
+    {
+      "id": "SIENA_2classes_RGB_S1D_IW_GRDH_1SDV_20261128T132517_20261128T132542_005668_00AE1B_9C9A_sigma0_vv_30m",
+      "filename": "SIENA_2classes_RGB_S1D_IW_GRDH_1SDV_20261128T132517_20261128T132542_005668_00AE1B_9C9A_sigma0_vv_30m.tif",
+      "sensing_start": "2026-11-28T13:25:17Z",
+      "sensing_end": "2026-11-28T13:25:42Z",
+      "sensing_date": "20261128",
+      "bounds": [
+        -111.82499757884923,
+        39.677068613057855,
+        -108.464590041278,
+        41.62773599296213
+      ],
+      "center": [
+        -110.14479381006362,
+        40.65240230300999
+      ]
+    },
+    {
+      "id": "SIENA_2classes_RGB_S1D_IW_GRDH_1SDV_20261128T132542_20261128T132607_005668_00AE1B_7CC3_sigma0_vv_30m",
+      "filename": "SIENA_2classes_RGB_S1D_IW_GRDH_1SDV_20261128T132542_20261128T132607_005668_00AE1B_7CC3_sigma0_vv_30m.tif",
+      "sensing_start": "2026-11-28T13:25:42Z",
+      "sensing_end": "2026-11-28T13:26:07Z",
+      "sensing_date": "20261128",
+      "bounds": [
+        -112.14581087116746,
+        38.18409109204364,
+        -108.85031416014611,
+        40.117494437046815
+      ],
+      "center": [
+        -110.49806251565678,
+        39.15079276454523
+      ]
+    },
+    {
+      "id": "SIENA_2classes_RGB_S1D_IW_GRDH_1SDV_20261128T132607_20261128T132632_005668_00AE1B_49FE_sigma0_vv_30m",
+      "filename": "SIENA_2classes_RGB_S1D_IW_GRDH_1SDV_20261128T132607_20261128T132632_005668_00AE1B_49FE_sigma0_vv_30m.tif",
+      "sensing_start": "2026-11-28T13:26:07Z",
+      "sensing_end": "2026-11-28T13:26:32Z",
+      "sensing_date": "20261128",
+      "bounds": [
+        -112.45939090045889,
+        36.689055037702055,
+        -109.22138890866525,
+        38.61018104896229
+      ],
+      "center": [
+        -110.84038990456207,
+        37.64961804333217
+      ]
+    },
+    {
+      "id": "SIENA_2classes_RGB_S1D_IW_GRDH_1SDV_20261128T132632_20261128T132657_005668_00AE1B_580D_sigma0_vv_30m",
+      "filename": "SIENA_2classes_RGB_S1D_IW_GRDH_1SDV_20261128T132632_20261128T132657_005668_00AE1B_580D_sigma0_vv_30m.tif",
+      "sensing_start": "2026-11-28T13:26:32Z",
+      "sensing_end": "2026-11-28T13:26:57Z",
+      "sensing_date": "20261128",
+      "bounds": [
+        -112.77000841953166,
+        35.18933022147302,
+        -109.58170619723215,
+        37.10333779617541
+      ],
+      "center": [
+        -111.17585730838191,
+        36.14633400882421
+      ]
+    },
+    {
+      "id": "SIENA_2classes_RGB_S1D_IW_GRDH_1SDV_20261128T132657_20261128T132722_005668_00AE1B_9601_sigma0_vv_30m",
+      "filename": "SIENA_2classes_RGB_S1D_IW_GRDH_1SDV_20261128T132657_20261128T132722_005668_00AE1B_9601_sigma0_vv_30m.tif",
+      "sensing_start": "2026-11-28T13:26:57Z",
+      "sensing_end": "2026-11-28T13:27:22Z",
+      "sensing_date": "20261128",
+      "bounds": [
+        -113.06306548865795,
+        33.684044990783704,
+        -109.94132696710497,
+        35.59723522423718
+      ],
+      "center": [
+        -111.50219622788146,
+        34.64064010751044
+      ]
+    },
+    {
+      "id": "SIENA_2classes_RGB_S1D_IW_GRDH_1SDV_20261128T132722_20261128T132747_005668_00AE1B_6F86_sigma0_vv_30m",
+      "filename": "SIENA_2classes_RGB_S1D_IW_GRDH_1SDV_20261128T132722_20261128T132747_005668_00AE1B_6F86_sigma0_vv_30m.tif",
+      "sensing_start": "2026-11-28T13:27:22Z",
+      "sensing_end": "2026-11-28T13:27:47Z",
+      "sensing_date": "20261128",
+      "bounds": [
+        -113.35572530816671,
+        32.17828819946926,
+        -110.29256840181287,
+        34.09002831070383
+      ],
+      "center": [
+        -111.82414685498979,
+        33.13415825508655
+      ]
+    },
+    {
+      "id": "SIENA_2classes_RGB_S1D_IW_GRDH_1SDV_20261128T132747_20261128T132812_005668_00AE1B_8B8F_sigma0_vv_30m",
+      "filename": "SIENA_2classes_RGB_S1D_IW_GRDH_1SDV_20261128T132747_20261128T132812_005668_00AE1B_8B8F_sigma0_vv_30m.tif",
+      "sensing_start": "2026-11-28T13:27:47Z",
+      "sensing_end": "2026-11-28T13:28:12Z",
+      "sensing_date": "20261128",
+      "bounds": [
+        -113.6531085176239,
+        30.670175390330524,
+        -110.63874540307103,
+        32.58357417597834
+      ],
+      "center": [
+        -112.14592696034747,
+        31.626874783154435
       ]
     }
   ]
