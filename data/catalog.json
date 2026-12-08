@@ -1,7 +1,7 @@
 {
   "version": 1,
   "description": "SIENA Sentinel-1 RGB flood classification GeoTIFF granules",
-  "product_count": 2405,
+  "product_count": 2407,
   "available_dates": [
     "20251214",
     "20251217",
@@ -40922,6 +40922,40 @@
       "center": [
         -127.7466526843861,
         70.25972459989407
+      ]
+    },
+    {
+      "id": "SIENA_2classes_RGB_S1D_IW_GRDH_1SDV_20261208T103004_20261208T103033_005812_00B31A_4A00_sigma0_vv_30m",
+      "filename": "SIENA_2classes_RGB_S1D_IW_GRDH_1SDV_20261208T103004_20261208T103033_005812_00B31A_4A00_sigma0_vv_30m.tif",
+      "sensing_start": "2026-12-08T10:30:04Z",
+      "sensing_end": "2026-12-08T10:30:33Z",
+      "sensing_date": "20261208",
+      "bounds": [
+        -70.71681843211061,
+        18.37658770101069,
+        -67.96361195234128,
+        20.57311546481297
+      ],
+      "center": [
+        -69.34021519222594,
+        19.474851582911832
+      ]
+    },
+    {
+      "id": "SIENA_2classes_RGB_S1D_IW_GRDH_1SDV_20261208T103033_20261208T103102_005812_00B31A_D0D3_sigma0_vv_30m",
+      "filename": "SIENA_2classes_RGB_S1D_IW_GRDH_1SDV_20261208T103033_20261208T103102_005812_00B31A_D0D3_sigma0_vv_30m.tif",
+      "sensing_start": "2026-12-08T10:30:33Z",
+      "sensing_end": "2026-12-08T10:31:02Z",
+      "sensing_date": "20261208",
+      "bounds": [
+        -71.02824669510898,
+        16.679055979906632,
+        -68.3333759604403,
+        18.807914670362248
+      ],
+      "center": [
+        -69.68081132777465,
+        17.74348532513444
       ]
     }
   ]
