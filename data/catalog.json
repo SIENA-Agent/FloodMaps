@@ -1,7 +1,7 @@
 {
   "version": 1,
   "description": "SIENA Sentinel-1 RGB flood classification GeoTIFF granules",
-  "product_count": 2334,
+  "product_count": 2337,
   "available_dates": [
     "20251214",
     "20251217",
@@ -19570,6 +19570,57 @@
       "center": [
         -71.53699361616543,
         38.662970460339494
+      ]
+    },
+    {
+      "id": "SIENA_2classes_RGB_S1D_IW_GRDH_1SDH_20261213T103035_20261213T103100_005885_00B5AD_B811_sigma0_hh_30m",
+      "filename": "SIENA_2classes_RGB_S1D_IW_GRDH_1SDH_20261213T103035_20261213T103100_005885_00B5AD_B811_sigma0_hh_30m.tif",
+      "sensing_start": "2026-12-13T10:30:35Z",
+      "sensing_end": "2026-12-13T10:31:00Z",
+      "sensing_date": "20261213",
+      "bounds": [
+        -67.25665131664738,
+        46.49182472582678,
+        -63.384337325625204,
+        48.38184088400846
+      ],
+      "center": [
+        -65.3204943211363,
+        47.43683280491762
+      ]
+    },
+    {
+      "id": "SIENA_2classes_RGB_S1D_IW_GRDH_1SDH_20261213T103100_20261213T103125_005885_00B5AD_23CC_sigma0_hh_30m",
+      "filename": "SIENA_2classes_RGB_S1D_IW_GRDH_1SDH_20261213T103100_20261213T103125_005885_00B5AD_23CC_sigma0_hh_30m.tif",
+      "sensing_start": "2026-12-13T10:31:00Z",
+      "sensing_end": "2026-12-13T10:31:25Z",
+      "sensing_date": "20261213",
+      "bounds": [
+        -67.59202145130422,
+        44.99448702931195,
+        -63.81022054960422,
+        46.88414550315362
+      ],
+      "center": [
+        -65.70112100045422,
+        45.93931626623278
+      ]
+    },
+    {
+      "id": "SIENA_2classes_RGB_S1D_IW_GRDH_1SDH_20261213T103125_20261213T103139_005885_00B5AD_F41B_sigma0_hh_30m",
+      "filename": "SIENA_2classes_RGB_S1D_IW_GRDH_1SDH_20261213T103125_20261213T103139_005885_00B5AD_F41B_sigma0_hh_30m.tif",
+      "sensing_start": "2026-12-13T10:31:25Z",
+      "sensing_end": "2026-12-13T10:31:39Z",
+      "sensing_date": "20261213",
+      "bounds": [
+        -67.71766011506516,
+        44.16741984866546,
+        -64.23983370320504,
+        45.3855210569361
+      ],
+      "center": [
+        -65.9787469091351,
+        44.77647045280078
       ]
     },
     {
