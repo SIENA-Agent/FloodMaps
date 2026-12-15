@@ -1,7 +1,7 @@
 {
   "version": 1,
   "description": "SIENA Sentinel-1 RGB flood classification GeoTIFF granules",
-  "product_count": 2322,
+  "product_count": 2325,
   "available_dates": [
     "20251214",
     "20251217",
@@ -18533,6 +18533,57 @@
       "center": [
         -104.86524163056913,
         50.15445298936001
+      ]
+    },
+    {
+      "id": "SIENA_2classes_RGB_S1C_IW_GRDH_1SDV_20261215T022719_20261215T022748_010779_015939_9362_sigma0_vv_30m",
+      "filename": "SIENA_2classes_RGB_S1C_IW_GRDH_1SDV_20261215T022719_20261215T022748_010779_015939_9362_sigma0_vv_30m.tif",
+      "sensing_start": "2026-12-15T02:27:19Z",
+      "sensing_end": "2026-12-15T02:27:48Z",
+      "sensing_date": "20261215",
+      "bounds": [
+        -132.39048967096457,
+        51.20113113170275,
+        -128.07174487217907,
+        53.35067392754223
+      ],
+      "center": [
+        -130.2311172715718,
+        52.27590252962249
+      ]
+    },
+    {
+      "id": "SIENA_2classes_RGB_S1C_IW_GRDH_1SDV_20261215T022748_20261215T022813_010779_015939_A84C_sigma0_vv_30m",
+      "filename": "SIENA_2classes_RGB_S1C_IW_GRDH_1SDV_20261215T022748_20261215T022813_010779_015939_A84C_sigma0_vv_30m.tif",
+      "sensing_start": "2026-12-15T02:27:48Z",
+      "sensing_end": "2026-12-15T02:28:13Z",
+      "sensing_date": "20261215",
+      "bounds": [
+        -132.92959603271166,
+        52.95075064316278,
+        -128.5057116175681,
+        54.84220681205915
+      ],
+      "center": [
+        -130.71765382513988,
+        53.89647872761097
+      ]
+    },
+    {
+      "id": "SIENA_2classes_RGB_S1C_IW_GRDH_1SDV_20261215T022813_20261215T022849_010779_015939_D33F_sigma0_vv_30m",
+      "filename": "SIENA_2classes_RGB_S1C_IW_GRDH_1SDV_20261215T022813_20261215T022849_010779_015939_D33F_sigma0_vv_30m.tif",
+      "sensing_start": "2026-12-15T02:28:13Z",
+      "sensing_end": "2026-12-15T02:28:49Z",
+      "sensing_date": "20261215",
+      "bounds": [
+        -133.86521323034333,
+        54.441183787058144,
+        -128.89692130495604,
+        57.0060993953781
+      ],
+      "center": [
+        -131.38106726764968,
+        55.723641591218126
       ]
     },
     {
