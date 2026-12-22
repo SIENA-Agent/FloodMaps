@@ -1,7 +1,7 @@
 {
   "version": 1,
   "description": "SIENA Sentinel-1 RGB flood classification GeoTIFF granules",
-  "product_count": 2320,
+  "product_count": 2331,
   "available_dates": [
     "20251214",
     "20251217",
@@ -4406,6 +4406,23 @@
       "center": [
         -68.02995513522032,
         35.79936213573841
+      ]
+    },
+    {
+      "id": "SIENA_2classes_RGB_S1C_IW_GRDH_1SDH_20261222T105532_20261222T105613_010886_015CD1_2CCD_sigma0_hh_30m",
+      "filename": "SIENA_2classes_RGB_S1C_IW_GRDH_1SDH_20261222T105532_20261222T105613_010886_015CD1_2CCD_sigma0_hh_30m.tif",
+      "sensing_start": "2026-12-22T10:55:32Z",
+      "sensing_end": "2026-12-22T10:56:13Z",
+      "sensing_date": "20261222",
+      "bounds": [
+        -74.11227086734448,
+        43.80863979906356,
+        -70.03481706572076,
+        46.64711279718846
+      ],
+      "center": [
+        -72.07354396653261,
+        45.22787629812601
       ]
     },
     {
@@ -39463,6 +39480,142 @@
       ]
     },
     {
+      "id": "SIENA_2classes_RGB_S1D_IW_GRDH_1SDV_20261221T234450_20261221T234519_006010_00B9F9_D0D0_sigma0_vv_30m",
+      "filename": "SIENA_2classes_RGB_S1D_IW_GRDH_1SDV_20261221T234450_20261221T234519_006010_00B9F9_D0D0_sigma0_vv_30m.tif",
+      "sensing_start": "2026-12-21T23:44:50Z",
+      "sensing_end": "2026-12-21T23:45:19Z",
+      "sensing_date": "20261221",
+      "bounds": [
+        -87.11294629703575,
+        28.29113145913869,
+        -84.16187413116761,
+        30.523125851429445
+      ],
+      "center": [
+        -85.63741021410168,
+        29.40712865528407
+      ]
+    },
+    {
+      "id": "SIENA_2classes_RGB_S1D_IW_GRDH_1SDV_20261221T234519_20261221T234544_006010_00B9F9_DA40_sigma0_vv_30m",
+      "filename": "SIENA_2classes_RGB_S1D_IW_GRDH_1SDV_20261221T234519_20261221T234544_006010_00B9F9_DA40_sigma0_vv_30m.tif",
+      "sensing_start": "2026-12-21T23:45:19Z",
+      "sensing_end": "2026-12-21T23:45:44Z",
+      "sensing_date": "20261221",
+      "bounds": [
+        -87.4586318546569,
+        30.06252220732251,
+        -84.5074147324631,
+        32.02121727182119
+      ],
+      "center": [
+        -85.98302329356,
+        31.04186973957185
+      ]
+    },
+    {
+      "id": "SIENA_2classes_RGB_S1D_IW_GRDH_1SDV_20261221T234544_20261221T234609_006010_00B9F9_CB0E_sigma0_vv_30m",
+      "filename": "SIENA_2classes_RGB_S1D_IW_GRDH_1SDV_20261221T234544_20261221T234609_006010_00B9F9_CB0E_sigma0_vv_30m.tif",
+      "sensing_start": "2026-12-21T23:45:44Z",
+      "sensing_end": "2026-12-21T23:46:09Z",
+      "sensing_date": "20261221",
+      "bounds": [
+        -87.81071656818611,
+        31.57556766252163,
+        -84.80253084696821,
+        33.520293250637124
+      ],
+      "center": [
+        -86.30662370757716,
+        32.54793045657938
+      ]
+    },
+    {
+      "id": "SIENA_2classes_RGB_S1D_IW_GRDH_1SDV_20261221T234609_20261221T234634_006010_00B9F9_1BC3_sigma0_vv_30m",
+      "filename": "SIENA_2classes_RGB_S1D_IW_GRDH_1SDV_20261221T234609_20261221T234634_006010_00B9F9_1BC3_sigma0_vv_30m.tif",
+      "sensing_start": "2026-12-21T23:46:09Z",
+      "sensing_end": "2026-12-21T23:46:34Z",
+      "sensing_date": "20261221",
+      "bounds": [
+        -88.16852845606633,
+        33.088707019559735,
+        -85.09940680314978,
+        35.018959815439985
+      ],
+      "center": [
+        -86.63396762960805,
+        34.05383341749986
+      ]
+    },
+    {
+      "id": "SIENA_2classes_RGB_S1D_IW_GRDH_1SDV_20261221T234634_20261221T234659_006010_00B9F9_E1C7_sigma0_vv_30m",
+      "filename": "SIENA_2classes_RGB_S1D_IW_GRDH_1SDV_20261221T234634_20261221T234659_006010_00B9F9_E1C7_sigma0_vv_30m.tif",
+      "sensing_start": "2026-12-21T23:46:34Z",
+      "sensing_end": "2026-12-21T23:46:59Z",
+      "sensing_date": "20261221",
+      "bounds": [
+        -88.53600591655527,
+        34.60177581757057,
+        -85.40034028933626,
+        36.51743177996037
+      ],
+      "center": [
+        -86.96817310294577,
+        35.559603798765465
+      ]
+    },
+    {
+      "id": "SIENA_2classes_RGB_S1D_IW_GRDH_1SDV_20261221T234659_20261221T234724_006010_00B9F9_5AF2_sigma0_vv_30m",
+      "filename": "SIENA_2classes_RGB_S1D_IW_GRDH_1SDV_20261221T234659_20261221T234724_006010_00B9F9_5AF2_sigma0_vv_30m.tif",
+      "sensing_start": "2026-12-21T23:46:59Z",
+      "sensing_end": "2026-12-21T23:47:24Z",
+      "sensing_date": "20261221",
+      "bounds": [
+        -88.91052340994715,
+        36.10698687057414,
+        -85.70434134877081,
+        38.01584282181788
+      ],
+      "center": [
+        -87.30743237935897,
+        37.06141484619601
+      ]
+    },
+    {
+      "id": "SIENA_2classes_RGB_S1D_IW_GRDH_1SDV_20261221T234724_20261221T234749_006010_00B9F9_B1F6_sigma0_vv_30m",
+      "filename": "SIENA_2classes_RGB_S1D_IW_GRDH_1SDV_20261221T234724_20261221T234749_006010_00B9F9_B1F6_sigma0_vv_30m.tif",
+      "sensing_start": "2026-12-21T23:47:24Z",
+      "sensing_end": "2026-12-21T23:47:49Z",
+      "sensing_date": "20261221",
+      "bounds": [
+        -89.29407783992124,
+        37.610781710709574,
+        -86.01236497740797,
+        39.514459797611025
+      ],
+      "center": [
+        -87.6532214086646,
+        38.5626207541603
+      ]
+    },
+    {
+      "id": "SIENA_2classes_RGB_S1D_IW_GRDH_1SDV_20261221T234749_20261221T234811_006010_00B9F9_3495_sigma0_vv_30m",
+      "filename": "SIENA_2classes_RGB_S1D_IW_GRDH_1SDV_20261221T234749_20261221T234811_006010_00B9F9_3495_sigma0_vv_30m.tif",
+      "sensing_start": "2026-12-21T23:47:49Z",
+      "sensing_end": "2026-12-21T23:48:11Z",
+      "sensing_date": "20261221",
+      "bounds": [
+        -89.62506886546193,
+        39.11363170972953,
+        -86.32227537250611,
+        40.80490551610249
+      ],
+      "center": [
+        -87.97367211898401,
+        39.959268612916006
+      ]
+    },
+    {
       "id": "SIENA_2classes_RGB_S1D_IW_GRDH_1SDV_20261222T012429_20261222T012451_006011_00BA00_C03D_sigma0_vv_30m",
       "filename": "SIENA_2classes_RGB_S1D_IW_GRDH_1SDV_20261222T012429_20261222T012451_006011_00BA00_C03D_sigma0_vv_30m.tif",
       "sensing_start": "2026-12-22T01:24:29Z",
@@ -39477,6 +39630,40 @@
       "center": [
         -110.97496215957095,
         32.4806023108017
+      ]
+    },
+    {
+      "id": "SIENA_2classes_RGB_S1D_IW_GRDH_1SDV_20261222T101332_20261222T101401_006016_00BA28_079A_sigma0_vv_30m",
+      "filename": "SIENA_2classes_RGB_S1D_IW_GRDH_1SDV_20261222T101332_20261222T101401_006016_00BA28_079A_sigma0_vv_30m.tif",
+      "sensing_start": "2026-12-22T10:13:32Z",
+      "sensing_end": "2026-12-22T10:14:01Z",
+      "sensing_date": "20261222",
+      "bounds": [
+        -66.5590496791676,
+        18.632409691403435,
+        -63.78647361299702,
+        20.824651751035837
+      ],
+      "center": [
+        -65.17276164608231,
+        19.728530721219634
+      ]
+    },
+    {
+      "id": "SIENA_2classes_RGB_S1D_IW_GRDH_1SDV_20261222T101401_20261222T101429_006016_00BA28_4D71_sigma0_vv_30m",
+      "filename": "SIENA_2classes_RGB_S1D_IW_GRDH_1SDV_20261222T101401_20261222T101429_006016_00BA28_4D71_sigma0_vv_30m.tif",
+      "sensing_start": "2026-12-22T10:14:01Z",
+      "sensing_end": "2026-12-22T10:14:29Z",
+      "sensing_date": "20261222",
+      "bounds": [
+        -66.88629567086429,
+        16.934505191270986,
+        -64.15330129958058,
+        19.058414673270065
+      ],
+      "center": [
+        -65.51979848522242,
+        17.996459932270525
       ]
     }
   ]
