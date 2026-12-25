@@ -1,7 +1,7 @@
 {
   "version": 1,
   "description": "SIENA Sentinel-1 RGB flood classification GeoTIFF granules",
-  "product_count": 2303,
+  "product_count": 2309,
   "available_dates": [
     "20251214",
     "20251217",
@@ -19417,6 +19417,57 @@
       "center": [
         -71.53728271548682,
         38.663256314813495
+      ]
+    },
+    {
+      "id": "SIENA_2classes_RGB_S1D_IW_GRDH_1SDH_20261225T103035_20261225T103100_006060_00BBBE_A3AA_sigma0_hh_30m",
+      "filename": "SIENA_2classes_RGB_S1D_IW_GRDH_1SDH_20261225T103035_20261225T103100_006060_00BBBE_A3AA_sigma0_hh_30m.tif",
+      "sensing_start": "2026-12-25T10:30:35Z",
+      "sensing_end": "2026-12-25T10:31:00Z",
+      "sensing_date": "20261225",
+      "bounds": [
+        -67.25767084620706,
+        46.49210450328122,
+        -63.38571649391828,
+        48.3818819000667
+      ],
+      "center": [
+        -65.32169367006267,
+        47.43699320167396
+      ]
+    },
+    {
+      "id": "SIENA_2classes_RGB_S1D_IW_GRDH_1SDH_20261225T103100_20261225T103125_006060_00BBBE_D0A2_sigma0_hh_30m",
+      "filename": "SIENA_2classes_RGB_S1D_IW_GRDH_1SDH_20261225T103100_20261225T103125_006060_00BBBE_D0A2_sigma0_hh_30m.tif",
+      "sensing_start": "2026-12-25T10:31:00Z",
+      "sensing_end": "2026-12-25T10:31:25Z",
+      "sensing_date": "20261225",
+      "bounds": [
+        -67.5931341115947,
+        44.99450271396324,
+        -63.81129881347941,
+        46.88419504014367
+      ],
+      "center": [
+        -65.70221646253705,
+        45.93934887705346
+      ]
+    },
+    {
+      "id": "SIENA_2classes_RGB_S1D_IW_GRDH_1SDH_20261225T103125_20261225T103138_006060_00BBBE_B442_sigma0_hh_30m",
+      "filename": "SIENA_2classes_RGB_S1D_IW_GRDH_1SDH_20261225T103125_20261225T103138_006060_00BBBE_B442_sigma0_hh_30m.tif",
+      "sensing_start": "2026-12-25T10:31:25Z",
+      "sensing_end": "2026-12-25T10:31:38Z",
+      "sensing_date": "20261225",
+      "bounds": [
+        -67.71845088286412,
+        44.16824218406339,
+        -64.24062709671738,
+        45.3855584514603
+      ],
+      "center": [
+        -65.97953898979074,
+        44.77690031776184
       ]
     },
     {
@@ -39188,6 +39239,57 @@
       "center": [
         -119.31467323800028,
         42.15597897807889
+      ]
+    },
+    {
+      "id": "SIENA_2classes_RGB_S1D_IW_GRDH_1SDV_20261225T103751_20261225T103821_006060_00BBC1_1C16_sigma0_vv_30m",
+      "filename": "SIENA_2classes_RGB_S1D_IW_GRDH_1SDV_20261225T103751_20261225T103821_006060_00BBC1_1C16_sigma0_vv_30m.tif",
+      "sensing_start": "2026-12-25T10:37:51Z",
+      "sensing_end": "2026-12-25T10:38:21Z",
+      "sensing_date": "20261225",
+      "bounds": [
+        -72.48217764678579,
+        19.936764137799397,
+        -69.68436660256546,
+        22.126454330552694
+      ],
+      "center": [
+        -71.08327212467563,
+        21.031609234176045
+      ]
+    },
+    {
+      "id": "SIENA_2classes_RGB_S1D_IW_GRDH_1SDV_20261225T103821_20261225T103846_006060_00BBC1_D5EE_sigma0_vv_30m",
+      "filename": "SIENA_2classes_RGB_S1D_IW_GRDH_1SDV_20261225T103821_20261225T103846_006060_00BBC1_D5EE_sigma0_vv_30m.tif",
+      "sensing_start": "2026-12-25T10:38:21Z",
+      "sensing_end": "2026-12-25T10:38:46Z",
+      "sensing_date": "20261225",
+      "bounds": [
+        -72.77202434933349,
+        18.428881848620634,
+        -70.05401019416084,
+        20.360117679794545
+      ],
+      "center": [
+        -71.41301727174717,
+        19.394499764207588
+      ]
+    },
+    {
+      "id": "SIENA_2classes_RGB_S1D_IW_GRDH_1SDV_20261225T103846_20261225T103911_006060_00BBC1_166F_sigma0_vv_30m",
+      "filename": "SIENA_2classes_RGB_S1D_IW_GRDH_1SDV_20261225T103846_20261225T103911_006060_00BBC1_166F_sigma0_vv_30m.tif",
+      "sensing_start": "2026-12-25T10:38:46Z",
+      "sensing_end": "2026-12-25T10:39:11Z",
+      "sensing_date": "20261225",
+      "bounds": [
+        -73.0629718477163,
+        16.905489077059002,
+        -70.38287184897955,
+        18.853379309632064
+      ],
+      "center": [
+        -71.72292184834792,
+        17.87943419334553
       ]
     }
   ]
